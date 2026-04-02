@@ -1,0 +1,121 @@
+.favorites-list {
+  padding: 24px 0;
+}
+
+.favorites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+.favorites-empty {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.favorites-empty-icon {
+  font-size: 72px;
+  margin-bottom: 16px;
+}
+
+.favorites-empty h2 {
+  font-size: 24px;
+  color: var(--text-primary);
+  margin: 0 0 12px 0;
+}
+
+.favorites-empty p {
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+.favorite-card {
+  position: relative;
+  background: var(--bg-card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px var(--shadow-color);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.favorite-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px var(--shadow-hover);
+}
+
+.favorite-card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.favorite-card-poster {
+  position: relative;
+  padding-top: 150%;
+  background-color: var(--bg-secondary);
+  overflow: hidden;
+}
+
+.favorite-card-poster img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.favorite-card-info {
+  padding: 16px;
+}
+
+.favorite-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: var(--text-primary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.favorite-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.favorite-remove-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(231, 76, 60, 0.9);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition:
+    opacity 0.2s,
+    background-color 0.2s;
+  z-index: 10;
+}
+
+.favorite-card:hover .favorite-remove-btn {
+  opacity: 1;
+}
+
+.favorite-remove-btn:hover {
+  background-color: #c0392b;
+}

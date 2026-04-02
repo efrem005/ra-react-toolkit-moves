@@ -1,0 +1,31 @@
+.theme-toggle {
+  font-size: 20px;
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.theme-toggle:hover {
+  border-color: #3498db;
+  background-color: rgba(52, 152, 219, 0.1);
+}
+
+.theme-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-theme="dark"] .theme-toggle {
+  border-color: #444;
+}
+
+[data-theme="dark"] .theme-toggle:hover {
+  border-color: #4fc3f7;
+  background-color: rgba(79, 195, 247, 0.1);
+}

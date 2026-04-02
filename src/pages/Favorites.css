@@ -1,0 +1,11 @@
+.favorites-page {
+  width: 100%;
+}
+
+.favorites-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 24px 0;
+  text-align: center;
+}
